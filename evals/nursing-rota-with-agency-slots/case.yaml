@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: nursing-rota-with-agency-slots
+expected_outcome: |
+  An English, left-to-right .xlsx for February 2027 with Day/Evening/Night columns
+  (3/3/2 slots), exactly 8 empty Night cells for the agency, Ben never on nights,
+  Chloe off 8-12 Feb, at least 11 hours between any nurse's shifts, totals within
+  one shift of each other, and Julia's evenings treated as a soft preference. The
+  independent check passes and the reply says what gave way.

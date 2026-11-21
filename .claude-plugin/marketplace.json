@@ -1,0 +1,37 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/refs/heads/main/marketplace/marketplace.schema.json",
+  "name": "on-call-scheduler-skill",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Zaid Rahhawi"
+  },
+  "metadata": {
+    "description": "Monthly on-call and shift rotas for hospital and clinic staff: a constraint solver, an Excel sheet in Arabic or English, and an independent checker for every rule."
+  },
+  "plugins": [
+    {
+      "name": "on-call-scheduler",
+      "description": "Builds and repairs on-call and shift rotas. Use when someone wants a monthly duty rota for doctors, residents, nurses or other staff made from names, shift times, days off, rules and preferences; wants an existing rota checked for broken rules or fairness; or needs a swap, a day off, someone joining or leaving mid-month, or shifts redistributed. Solves with OR-Tools CP-SAT, writes an Excel sheet in Arabic or English, and re-checks every rule from the finished file. Not for appointment booking, room or equipment scheduling, or payroll. Applies even when the user never says schedule, such as a pasted list of names and days off or a request for a جدول خفارات.",
+      "repository": "https://github.com/the-braveknight/on-call-scheduler-skill",
+      "version": "1.0.0",
+      "author": {
+        "name": "Zaid Rahhawi"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "scheduling",
+        "rota",
+        "roster",
+        "on-call",
+        "shifts",
+        "healthcare",
+        "nursing",
+        "or-tools",
+        "cp-sat",
+        "excel"
+      ],
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Medical Ward Nursing Rota",
+  "year": 2027,
+  "month": 1,
+  "language": "en",
+  "weekend": ["Sat", "Sun"],
+  "fairness_unit": "shifts",
+  "total_range": [20, 21],
+  "no_morning_after_night": true,
+  "min_rest_hours": 8,
+
+  "shifts": [
+    {"code": "D", "label": "Day",     "hours": "7 AM - 3 PM",  "start": 7,  "end": 15, "kind": "morning", "slots": 3},
+    {"code": "E", "label": "Evening", "hours": "3 PM - 11 PM", "start": 15, "end": 23, "kind": "evening", "slots": 3},
+    {"code": "N", "label": "Night",   "hours": "11 PM - 7 AM", "start": 23, "end": 31, "kind": "night",   "slots": 2}
+  ],
+
+  "staff": [
+    {"name": "Anna Lee"},
+    {"name": "Ben Carter", "forbidden_shifts": ["N"]},
+    {"name": "Chloe Diaz", "days_off": [10, 11, 12]},
+    {"name": "David Kim"},
+    {"name": "Emma Novak"},
+    {"name": "Farah Haddad", "forbidden_weekdays": ["Fri"]},
+    {"name": "George Mills"},
+    {"name": "Hana Sato", "mode": "single_only"},
+    {"name": "Ian Brooks"},
+    {"name": "Julia Ortiz", "total_range": [16, 17]},
+    {"name": "Kofi Mensah"},
+    {"name": "Lena Weber", "available_from": 8, "total_range": [15, 16]}
+  ],
+
+  "open_slots": {"count": 6, "shifts": ["N"]},
+
+  "preferences": [
+    {"type": "avoid_shifts", "staff": "Julia Ortiz", "shifts": ["E"], "weight": 80, "label": "Julia has a second job in the evenings"},
+    {"type": "avoid_weekdays", "staff": "Ian Brooks", "weekdays": ["Sun"], "weight": 60},
+    {"type": "day_off_after_night", "staff": "all", "weight": 20},
+    {"type": "max_run", "length": 4, "staff": "all", "weight": 30},
+    {"type": "balance", "measure": "nights", "staff": ["Anna Lee", "Chloe Diaz", "David Kim", "Emma Novak", "Farah Haddad", "George Mills", "Hana Sato", "Ian Brooks", "Kofi Mensah"], "weight": 100},
+    {"type": "balance", "measure": "weekend", "weight": 60}
+  ]
+}

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: build-month-from-roster
+expected_outcome: |
+  An .xlsx rota for January 2027 in the right-to-left house style, built by the
+  solver, whose independent check passes with no errors: every slot filled,
+  totals 22-23, no morning after a night,
+  Mustafa and Haider only on combined days or single ER evenings, Omar with no
+  nights, Sara off 10-12. The reply leads with whether all rules are met, gives a
+  per-doctor table and lists what gave way (Zainab/Noor differences, Heba's Fridays).
+  Maryam's evening job is treated as a preference to avoid ER evenings, not a firm ban.

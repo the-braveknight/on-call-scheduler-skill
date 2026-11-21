@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: doctor-joins-mid-month
+expected_outcome: |
+  A repaired December rota where days 1-14 are unchanged, أحمد سامي works only
+  from the 15th (about 10 shifts), علي حسن is off on the 20th, donors each lose at
+  most 2 shifts, and all other rules still pass the independent checker. The reply
+  shows a before/after table of exactly the cells that changed.
+context:
+  scaffold_script: place-files.sh

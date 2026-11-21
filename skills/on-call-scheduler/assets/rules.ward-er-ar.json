@@ -1,0 +1,282 @@
+{
+  "title": "جدول خفارات الأطباء المقيمين",
+  "year": 2026,
+  "month": 12,
+  "language": "ar",
+  "weekend": [
+    "Fri",
+    "Sat"
+  ],
+  "fairness_unit": "shifts",
+  "total_range": [
+    22,
+    23
+  ],
+  "no_morning_after_night": true,
+  "shifts": [
+    {
+      "code": "WA",
+      "label": "صباحي",
+      "hours": "8 AM - 8 PM",
+      "start": 8,
+      "end": 20,
+      "group": "ward",
+      "kind": "morning",
+      "slots": 2
+    },
+    {
+      "code": "WN",
+      "label": "ليلي",
+      "hours": "8 PM - 8 AM",
+      "start": 20,
+      "end": 32,
+      "group": "ward",
+      "kind": "night",
+      "slots": 2
+    },
+    {
+      "code": "EA",
+      "label": "طوارئ صباحي",
+      "hours": "8 AM - 4 PM",
+      "start": 8,
+      "end": 16,
+      "group": "er",
+      "kind": "morning",
+      "slots": 2
+    },
+    {
+      "code": "EP",
+      "label": "طوارئ مسائي",
+      "hours": "4 PM - 12 AM",
+      "start": 16,
+      "end": 24,
+      "group": "er",
+      "kind": "evening",
+      "slots": 2
+    },
+    {
+      "code": "EN",
+      "label": "طوارئ ليلي",
+      "hours": "12 AM - 8 AM",
+      "start": 24,
+      "end": 32,
+      "group": "er",
+      "kind": "night",
+      "slots": 2
+    }
+  ],
+  "groups": [
+    {
+      "id": "ward",
+      "label": "الردهات",
+      "layout": "by_unit",
+      "unit_label": "ردهة",
+      "color": "1F4E79",
+      "sub_color": "DDEBF7"
+    },
+    {
+      "id": "er",
+      "label": "الطوارئ",
+      "layout": "by_shift",
+      "color": "8B2E2E",
+      "sub_color": "F6DEDE"
+    }
+  ],
+  "combos": [
+    [
+      "EA",
+      "WN"
+    ],
+    [
+      "WA",
+      "WN"
+    ],
+    [
+      "WA",
+      "EN"
+    ],
+    [
+      "EA",
+      "EN"
+    ]
+  ],
+  "staff": [
+    {
+      "name": "علي حسن"
+    },
+    {
+      "name": "سارة كريم",
+      "days_off": [
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "name": "عمر جاسم",
+      "forbidden_shifts": [
+        "WN",
+        "EN"
+      ]
+    },
+    {
+      "name": "زينب علي"
+    },
+    {
+      "name": "مصطفى أحمد",
+      "mode": "combined_only",
+      "singles": [
+        "EP"
+      ]
+    },
+    {
+      "name": "حيدر عباس",
+      "mode": "combined_only",
+      "singles": [
+        "EP"
+      ]
+    },
+    {
+      "name": "نور الهدى"
+    },
+    {
+      "name": "ياسر محمد",
+      "mode": "single_only"
+    },
+    {
+      "name": "مريم سعد"
+    },
+    {
+      "name": "حسين فاضل"
+    },
+    {
+      "name": "رقية ماجد",
+      "days_off": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "أحمد رعد"
+    },
+    {
+      "name": "هبة صلاح"
+    },
+    {
+      "name": "كرار ناصر"
+    }
+  ],
+  "never_together": [
+    {
+      "staff": [
+        "علي حسن",
+        "ياسر محمد"
+      ],
+      "shifts": [
+        "EA",
+        "EP",
+        "EN"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "type": "pair_identical",
+      "staff": [
+        "زينب علي",
+        "نور الهدى"
+      ],
+      "weight": 150
+    },
+    {
+      "type": "avoid_weekdays",
+      "staff": "هبة صلاح",
+      "weekdays": [
+        "Fri"
+      ],
+      "weight": 100
+    },
+    {
+      "type": "avoid_days",
+      "staff": "حسين فاضل",
+      "days": [
+        10,
+        11
+      ],
+      "weight": 120
+    },
+    {
+      "type": "prefer_shifts",
+      "staff": "مريم سعد",
+      "shifts": [
+        "WA",
+        "EA"
+      ],
+      "weight": 10
+    },
+    {
+      "type": "avoid_shifts",
+      "staff": "مريم سعد",
+      "shifts": [
+        "EP"
+      ],
+      "weight": 80,
+      "label": "part-time job: مريم سعد avoids ER evenings"
+    },
+    {
+      "type": "shift_before_combined",
+      "staff": [
+        "مصطفى أحمد",
+        "حيدر عباس"
+      ],
+      "shift": "EP",
+      "weight": 40
+    },
+    {
+      "type": "day_off_after_night",
+      "staff": "all",
+      "weight": 15
+    },
+    {
+      "type": "max_run",
+      "staff": "all",
+      "length": 3,
+      "weight": 20
+    },
+    {
+      "type": "spread",
+      "staff": "all",
+      "shift": "EP",
+      "window": 3,
+      "weight": 20
+    },
+    {
+      "type": "balance",
+      "staff": [
+        "علي حسن",
+        "سارة كريم",
+        "زينب علي",
+        "نور الهدى",
+        "ياسر محمد",
+        "مريم سعد",
+        "حسين فاضل",
+        "رقية ماجد",
+        "أحمد رعد",
+        "هبة صلاح",
+        "كرار ناصر"
+      ],
+      "measure": "nights",
+      "weight": 100
+    },
+    {
+      "type": "balance",
+      "measure": "er",
+      "weight": 60
+    },
+    {
+      "type": "balance",
+      "measure": "weekend",
+      "weight": 60
+    }
+  ]
+}
