@@ -13,4 +13,4 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: swift-microservices/ci/.github/workflows/pull_request_label.yml@cbf337bd0589d1dd72a12039eba45959b105d15c  # 1.0.0
+    uses: swift-microservices/ci/.github/workflows/pull_request_label.yml@66d74c9b5e8c633e7c4f1f394ffc0a392eb1fc3b  # 1.9.1
